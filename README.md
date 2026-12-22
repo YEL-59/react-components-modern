@@ -100,7 +100,7 @@ src/
 ## 🚀 Installation
 
 ```bash
-npm install @your-org/react-components
+git clone https://github.com/YEL-59/react-components-modern.git
 ```
 
 ## 🚀 Quick Start
@@ -108,13 +108,13 @@ npm install @your-org/react-components
 ### 1. Installation
 
 ```bash
-npm install @your-org/react-components
+git clone https://github.com/YEL-59/react-components-modern.git
 ```
 
 ### 2. Setup Providers
 
 ```jsx
-import { QueryProvider, ThemeProvider } from '@your-org/react-components'
+import { QueryProvider, ThemeProvider } from 'react-components-modern'
 
 function App() {
   return (
@@ -137,7 +137,7 @@ import {
   useForm, 
   zodResolver, 
   z 
-} from '@your-org/react-components'
+} from 'react-components-modern'
 
 // Define validation schema
 const schema = z.object({
@@ -167,11 +167,11 @@ function MyForm() {
 
 ```jsx
 // Import entire feature
-import { LoginForm, useAuth, AuthProvider } from '@your-org/react-components';
+import { LoginForm, useAuth, AuthProvider } from 'react-components-modern';
 
 // Or import from specific feature (tree-shaking friendly)
-import { LoginForm } from '@your-org/react-components/features/auth';
-import { useAuth } from '@your-org/react-components/hooks';
+import { LoginForm } from 'react-components-modern/features/auth';
+import { useAuth } from 'react-components-modern/hooks';
 ```
 
 ### Component Categories
@@ -184,7 +184,7 @@ import {
   Modal, 
   Card, 
   Badge 
-} from '@your-org/react-components';
+} from 'react-components-modern';
 ```
 
 #### Hooks
@@ -193,7 +193,7 @@ import {
   useLocalStorage, 
   useDebounce, 
   useToggle 
-} from '@your-org/react-components';
+} from 'react-components-modern';
 ```
 
 #### Contexts
@@ -202,13 +202,13 @@ import {
   ThemeProvider, 
   useTheme,
   AuthProvider 
-} from '@your-org/react-components';
+} from 'react-components-modern';
 ```
 
 ## 🎨 Theming
 
 ```jsx
-import { ThemeProvider, useTheme } from '@your-org/react-components';
+import { ThemeProvider, useTheme } from 'react-components-modern';
 
 function App() {
   return (
@@ -293,10 +293,10 @@ This package is optimized for tree shaking. Import only what you need:
 
 ```jsx
 // ✅ Good - only imports Button
-import { Button } from '@your-org/react-components';
+import { Button } from 'react-components-modern';
 
 // ❌ Avoid - imports everything
-import * as Components from '@your-org/react-components';
+import * as Components from 'react-components-modern';
 ```
 
 ## 🧪 Testing
@@ -326,6 +326,6 @@ MIT License - see LICENSE file for details.
 
 ## 🔗 Links
 
-- [GitHub Repository](https://github.com/your-org/react-components)
-- [Documentation](https://your-org.github.io/react-components)
-- [NPM Package](https://www.npmjs.com/package/@your-org/react-components)
+- [GitHub Repository](https://github.com/YEL-59/react-components-modern)
+
+- [NPM Package](https://www.npmjs.com/package/react-components-modern)
