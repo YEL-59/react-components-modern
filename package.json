@@ -10,9 +10,9 @@
     "README.md"
   ],
   "scripts": {
-    "build": "node init && rollup -c",
-    "build:watch": "node init && rollup -c -w",
-    "dev": "node init && rollup -c -w",
+    "build": "rollup -c",
+    "build:watch": "rollup -c -w",
+    "dev": "rollup -c -w",
     "test": "jest",
     "test:watch": "jest --watch",
     "lint": "eslint src --ext .js,.jsx,.ts,.tsx",
